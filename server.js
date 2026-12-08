@@ -1,10 +1,11 @@
 import 'express-async-errors';
+import dotenv from 'dotenv';
+dotenv.config();
 import express from 'express';
 import mongoose from 'mongoose';
 import cors from 'cors';
 import helmet from 'helmet';
 import morgan from 'morgan';
-import dotenv from 'dotenv';
 
 import authRoutes from './routes/auth.js';
 import courseRoutes from './routes/courses.js';
@@ -13,7 +14,6 @@ import checkoutRoutes from './routes/checkout.js';
 import chatRoutes from './routes/chat.js';
 import progressRoutes from './routes/progress.js';
 
-dotenv.config();
 
 const app = express();
 
